@@ -1,5 +1,11 @@
 # Astro Starter Kit: Basics
 
+## This lesson
+
+The home route [src/pages/index.astro](src/pages/index.astro) passes its browser title into [Layout.astro](src/layouts/Layout.astro) and renders a single **Home Page** heading. This lesson does not contain the sample Card component mentioned in the starter kit.
+
+From the repository root run `npm ci` and `npm run dev`. Open the URL Astro prints. To verify the routing and layout, change the heading or the supplied title and observe the result; run `npm run build` to check the static build.
+
 ```
 npm create astro@latest -- --template basics
 ```
