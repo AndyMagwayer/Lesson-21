@@ -52,3 +52,7 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Understand where route content appears
+
+The body in [Layout.astro](src/layouts/Layout.astro) renders a default `<slot />`. The heading belongs in [index.astro](src/pages/index.astro), inside the layout invocation. Put route-only markup there; add a shared header to the layout outside the slot if every route should display it.
