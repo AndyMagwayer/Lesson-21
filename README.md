@@ -52,3 +52,7 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Locate the starter favicon
+
+[Layout.astro](src/layouts/Layout.astro) references `/favicon.svg` from the page head. Inspect the tab icon separately from the Home Page heading, and keep that root-relative path in mind if deploying under a subpath.
