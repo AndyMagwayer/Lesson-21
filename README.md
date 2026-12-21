@@ -52,3 +52,7 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Know where the shared color tokens live
+
+[Layout.astro](src/layouts/Layout.astro) declares `--accent` and `--accent-gradient` in its global styles. Changing a token will not by itself recolor the bare Home Page heading; apply the token through a CSS rule on the element that should use it.
