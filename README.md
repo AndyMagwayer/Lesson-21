@@ -52,3 +52,7 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Set the page description before publishing
+
+[Layout.astro](src/layouts/Layout.astro) accepts a per-page `title` prop, but the meta description is the fixed starter text `Astro description`. Changing the heading or passing a different title does not change that metadata. When reusing the layout for real pages, expose a description prop and inspect the generated page head after the production build so each route has a useful description.
