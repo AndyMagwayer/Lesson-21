@@ -52,3 +52,7 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Use the installed project scripts rather than rebuilding the starter
+
+The existing [package.json](package.json) pins an Astro 2.8-compatible range and provides both `dev` and `start` as aliases for `astro dev`. The starter README's `npm create astro@latest` command generates a new project; it is not needed for this checkout. Use the committed lockfile with `npm ci`, run `npm run dev`, and check the server URL printed in the terminal instead of assuming the starter's example port. No installation or runtime test was performed in this documentation pass.
