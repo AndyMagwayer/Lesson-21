@@ -52,3 +52,8 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+
+## Check the shared document language before translating a route
+
+[Layout.astro](src/layouts/Layout.astro) fixes the root document language to `en`. It is independent of the route title supplied in [index.astro](src/pages/index.astro). If translating the home page, expose the appropriate language in the layout and inspect the generated `<html lang>` after building. This helps assistive technology pronounce each page correctly.
